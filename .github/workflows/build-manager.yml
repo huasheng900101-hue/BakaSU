@@ -118,7 +118,7 @@ jobs:
           fetch-depth: 0
           ref: 48fa4bb7ec8bddb8ea932a8c9be0877f89a1fa73
 
-        - name: Determine commit for build
+      - name: Determine commit for build
         id: commit
         run: |
           if [ "${{ github.event_name }}" == "workflow_dispatch" ]; then
